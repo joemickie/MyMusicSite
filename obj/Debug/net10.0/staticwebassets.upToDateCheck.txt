@@ -1,0 +1,6 @@
+wwwroot\index.html
+wwwroot\script.js
+wwwroot\styles.css
+C:\Users\chukw\Documents\Codes\MyMusicSite\MyMusicSite\wwwroot\index.html
+C:\Users\chukw\Documents\Codes\MyMusicSite\MyMusicSite\wwwroot\script.js
+C:\Users\chukw\Documents\Codes\MyMusicSite\MyMusicSite\wwwroot\styles.css
